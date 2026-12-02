@@ -1,0 +1,31 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Secrets
+GoogleService-Info*.plist
+.env
+
+# Learning content is private (lessons, practice, books, cheat sheets, covers, story art)
+Life Gramar/Resources/Lessons/
+Life Gramar/Resources/Books/
+Life Gramar/Resources/*_practice.json
+Life Gramar/Resources/story_book*.json
+Life Gramar/Resources/Assets.xcassets/cheatsheet*/
+Life Gramar/Resources/Assets.xcassets/coverImage*/
+Life Gramar/Resources/Assets.xcassets/Stories/
+
+# Local working files
+_old_local_git/
+_original_covers/
+_tools/
+_to_delete/
+Claude outputs/
+_lg_data.tgz
+*_image_prompts.md
+/*.html
+LaunchInfo.plist
